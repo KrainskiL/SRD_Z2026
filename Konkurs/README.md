@@ -4,7 +4,9 @@ Na czas konkursu należy dobrać się w zespoły. Proszę nazwać zespół (nazw
 
 ### Zbiór danych i cel konkursu
 Celem konkursu jest uzyskanie jak największej metryki celu w klasyfikacji zmiennej celu **IsIPA**.
-Metryką celu jest [**F1-Score**](https://en.wikipedia.org/wiki/F-score).
+Metryką celu jest:
+* [**F1-Score**](https://en.wikipedia.org/wiki/F-score) dla grup 11, 13, 15, 17,
+* [**Accuracy**](https://en.wikipedia.org/wiki/Accuracy_and_precision) dla grup 12, 14, 16.
 
 Do stworzenia i optymalizacji modelu proszę wykorzystać zbiór danych **IPA.csv**, natomiast finalną predykcję należy wykonać na zbiorze **IPA_test.csv**. Opis zbioru znajduje się w pliku **IPA_description.txt**.
 
