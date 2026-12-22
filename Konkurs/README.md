@@ -37,6 +37,14 @@ Tabela z rankingiem zespołów pojawi się na GitHubie w poniższym pliku README
 | ŁAK               | 0.7896       | 1          | HistGradientBoosting                                      | Python    |
 | Misie Kolorowe    | 0.7054       | 0          | Logistic Regression                                       | Python    |
 
+**Grupa 12**
+
+| **Zespół**   | **Accuracy** | **Punkty** | **Model**                                                           | **Język** |
+|--------------|--------------|------------|---------------------------------------------------------------------|-----------|
+| Opusy        | 0.8742       | 5          | Ensemble: CatBoost, LightGBM, XGBoost i TabICL                      | Python    |
+| skibidisigma | 0.8712       | 4          | Ensemble: LightGBM, XGBoost, CatBoost, ExtraTrees, RF, Log Reg, MLP | Python    |
+| Karczochy    | 0.8698       | 3          | HistGradientBoosting + CatBoost                                     | Python    |
+
 **Grupa 13**
 
 | **Zespół**  | **F1-score** | **Punkty** | **Model**                                                                                               | **Język** |
@@ -46,12 +54,29 @@ Tabela z rankingiem zespołów pojawi się na GitHubie w poniższym pliku README
 | Spsosz      | 0.7973       | 3          | XGBoost                                                                                                 | Python    |
 | Renifery 67 | 0.7970       | 2          | Ensemble: LightGBM, CatBoost, XGBoost, ExtraTrees, MLP                                                  | Python    |
 
+
+**Grupa 14**
+
+| **Zespół**         | **Accuracy** | **Punkty** | **Model**                                                  | **Język** |
+|--------------------|--------------|------------|------------------------------------------------------------|-----------|
+| Misspredict        | 0.8722       | 5          | Ensemble: HGB, RF, ExtraTrees, LightGBM, XGBoost, CatBoost | Python    |
+| SRDoom             | 0.8720       | 4          | XGBoost                                                    | Python    |
+| Niechińska Agentka | 0.8712       | 3          | HistGradientBoosting                                       | Python    |
+
 **Grupa 15**
 
 | **Zespół** | **F1-score** | **Punkty** | **Model** | **Język** |
 |------------|--------------|------------|-----------|-----------|
 | Juhuski    | 0.7978       | 5          | XGBoost   | Python    |
 | Rumba      | 0.7969       | 4          | XGBoost   | Python    |
+
+**Grupa 16**
+
+| **Zespół**                | **Accuracy** | **Punkty** | **Model**                                               | **Język** |
+|---------------------------|--------------|------------|---------------------------------------------------------|-----------|
+| Ensemble: Claude + Gemini | 0.8736       | 5          | Ensemble: LightGBM, XGBoost, CatBoost, ExtraTrees i MLP | Python    |
+| Tresmontadidos            | 0.8726       | 4          | Ensemble: LightGBM, XGBoost, CatBoost, ExtraTrees i MLP | Python    |
+| XDDMM                     | 0.8724       | 3          | Ensemble: LightGBM, CatBoost, XGBoost                   | Python    |
 
 **Grupa 17**
 
